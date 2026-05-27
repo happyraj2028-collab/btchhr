@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Happy Raj | Get In Touch For Your Dream Website</title>
+  <meta name="description" content="Contact Happy Raj for professional website development. Get a free quote today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-grid"></div><div class="bg-noise"></div>
+  <div class="gradient-orb orb-1"></div><div class="gradient-orb orb-2"></div>
+  <div class="cursor-glow"></div>
+  <canvas id="diamondCanvas"></canvas>
+
+  <nav class="navbar"><div class="nav-inner container">
+    <a href="index.html" class="nav-logo">Happy<span style="color:var(--accent)">.</span>Dev <span class="logo-dot"></span></a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="nav-link">Home</a></li><li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li><li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+      <li><a href="pricing.html" class="nav-link">Pricing</a></li><li><a href="blog.html" class="nav-link">Blog</a></li>
+      <li><a href="testimonials.html" class="nav-link">Reviews</a></li><li><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li><a href="contact.html" class="nav-link active">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Hire Me →</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div></nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-tag" data-aos>Contact</span>
+      <h1 class="section-title" data-aos data-delay="100">Let's Build Your <span class="gradient-text">Dream Website</span></h1>
+      <p class="section-desc" data-aos data-delay="200">Fill the form below and I'll get back to you within 24 hours. Let's make something amazing!</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:20px;">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:start;">
+
+        <!-- CONTACT FORM — sends email to webdeveloperprofinal@gmail.com -->
+        <form class="glass" style="padding:40px;" id="contactForm" data-aos="fade-right">
+          <input type="hidden" name="_subject" value="🔥 New Website Inquiry from HappyRaj.Dev!">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+
+          <h2 style="font-family:var(--font-display);font-size:24px;font-weight:700;margin-bottom:28px;">📩 Send Me a Message</h2>
+          <div class="form-row">
+            <div class="form-group"><label for="name">Your Name *</label><input type="text" name="name" id="name" class="form-input" placeholder="John Doe" required></div>
+            <div class="form-group"><label for="email">Your Email *</label><input type="email" name="email" id="email" class="form-input" placeholder="john@example.com" required></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label for="phone">Phone / WhatsApp</label><input type="tel" name="phone" id="phone" class="form-input" placeholder="+91 73485 15239"></div>
+            <div class="form-group"><label for="budget">Budget Range</label>
+              <select name="budget" id="budget" class="form-input" style="appearance:auto;">
+                <option value="">Select budget</option><option>$500 - $1,000</option><option>$1,000 - $3,000</option><option>$3,000 - $5,000</option><option>$5,000 - $10,000</option><option>$10,000+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group"><label for="service">Service Needed</label>
+            <select name="service" id="service" class="form-input" style="appearance:auto;">
+              <option value="">Select service</option><option>Custom Website Development</option><option>E-Commerce Store</option><option>Web Application / SaaS</option><option>UI/UX Design</option><option>Landing Page</option><option>Website Redesign</option><option>SEO Optimization</option><option>AI Chatbot Integration</option><option>Monthly Subscription Plan</option><option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="message">Project Details *</label><textarea name="message" id="message" class="form-input" rows="5" placeholder="Tell me about your project — what's your business, goals, timeline, and any specific features you need..." required></textarea></div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span>Send Message</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+          <p style="text-align:center;margin-top:14px;font-size:12px;color:var(--text-muted);">🔒 Your information is 100% secure and never shared.</p>
+        </form>
+
+        <!-- CONTACT INFO + SOCIAL MEDIA -->
+        <div data-aos="fade-left" style="display:flex;flex-direction:column;gap:16px;">
+          <div class="glass" style="padding:24px;display:flex;align-items:center;gap:16px;">
+            <div style="width:50px;height:50px;border-radius:12px;background:rgba(124,92,255,.1);display:flex;align-items:center;justify-content:center;color:var(--accent);flex-shrink:0;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div><h4 style="font-size:15px;font-weight:600;margin-bottom:2px;">Email</h4><a href="mailto:webdeveloperprofinal@gmail.com" style="color:var(--text-dim);font-size:14px;">webdeveloperprofinal@gmail.com</a></div>
+          </div>
+
+          <div class="glass" style="padding:24px;display:flex;align-items:center;gap:16px;">
+            <div style="width:50px;height:50px;border-radius:12px;background:rgba(37,211,102,.1);display:flex;align-items:center;justify-content:center;color:#25d366;flex-shrink:0;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.625-1.476A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75c-2.17 0-4.207-.576-5.963-1.584l-.427-.254-2.746.877.877-2.746-.254-.427A9.72 9.72 0 012.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75z"/></svg>
+            </div>
+            <div><h4 style="font-size:15px;font-weight:600;margin-bottom:2px;">WhatsApp</h4><p style="color:var(--text-dim);font-size:14px;"><a href="https://wa.me/917348515239" target="_blank" style="color:inherit;text-decoration:none;transition:color 0.2s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='inherit'">+91 73485 15239</a></p></div>
+          </div>
+
+          <div class="glass" style="padding:24px;display:flex;align-items:center;gap:16px;">
+            <div style="width:50px;height:50px;border-radius:12px;background:rgba(255,92,170,.1);display:flex;align-items:center;justify-content:center;color:var(--accent3);flex-shrink:0;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div><h4 style="font-size:15px;font-weight:600;margin-bottom:2px;">Location</h4><p style="color:var(--text-dim);font-size:14px;">India 🇮🇳 (Available Worldwide)</p></div>
+          </div>
+
+          <div class="glass" style="padding:24px;display:flex;align-items:center;gap:16px;">
+            <div style="width:50px;height:50px;border-radius:12px;background:rgba(34,197,94,.1);display:flex;align-items:center;justify-content:center;color:#22c55e;flex-shrink:0;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div><h4 style="font-size:15px;font-weight:600;margin-bottom:2px;">Response Time</h4><p style="color:var(--text-dim);font-size:14px;">Within 24 hours ⚡</p></div>
+          </div>
+
+          <!-- SOCIAL MEDIA -->
+          <div class="glass" style="padding:24px;">
+            <h4 style="font-size:15px;font-weight:600;margin-bottom:16px;">Follow Me on Social Media</h4>
+            <div class="social-grid">
+              <a href="https://github.com/" target="_blank" class="social-btn github" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+              <a href="https://linkedin.com/" target="_blank" class="social-btn linkedin" aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+              <a href="https://twitter.com/" target="_blank" class="social-btn twitter" aria-label="Twitter/X">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="https://instagram.com/happy__raj__001" target="_blank" class="social-btn instagram" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="https://wa.me/917348515239" target="_blank" class="social-btn whatsapp" aria-label="WhatsApp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492l4.625-1.476A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75c-2.17 0-4.207-.576-5.963-1.584l-.427-.254-2.746.877.877-2.746-.254-.427A9.72 9.72 0 012.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75z"/></svg>
+              </a>
+              <a href="https://youtube.com/" target="_blank" class="social-btn youtube" aria-label="YouTube">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="nav-logo" style="font-size:22px;">Happy<span style="color:var(--accent)">.</span>Dev</div><p>Premium digital experiences that grow businesses.</p></div>
+      <div><div class="footer-title">Pages</div><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li></ul></div>
+      <div><div class="footer-title">More</div><ul class="footer-links"><li><a href="pricing.html">Pricing</a></li><li><a href="blog.html">Blog</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><div class="footer-title">Contact</div><ul class="footer-links"><li><a href="mailto:webdeveloperprofinal@gmail.com">webdeveloperprofinal@gmail.com</a></li><li><a href="#">India 🇮🇳</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Happy Raj. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/" target="_blank" aria-label="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        <a href="https://twitter.com/" target="_blank" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="https://instagram.com/happy__raj__001" target="_blank" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg></a>
+      </div>
+    </div>
+  </div></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

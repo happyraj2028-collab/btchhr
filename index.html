@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Raj — Professional Website Developer | Premium Web Solutions</title>
+  <meta name="description" content="Happy Raj is a professional website developer creating premium, high-performance websites, web apps, and digital solutions for businesses worldwide.">
+  <meta name="keywords" content="website developer, web design, freelance developer, premium websites, Happy Raj">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-noise"></div>
+  <div class="gradient-orb orb-1"></div>
+  <div class="gradient-orb orb-2"></div>
+  <div class="gradient-orb orb-3"></div>
+  <div class="cursor-glow"></div>
+  <canvas id="diamondCanvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <a href="index.html" class="nav-logo">Happy<span style="color:var(--accent)">.</span>Dev <span class="logo-dot"></span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="testimonials.html" class="nav-link">Reviews</a></li>
+        <li><a href="faq.html" class="nav-link">FAQ</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">Hire Me →</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="page-hero" id="hero" style="padding-bottom:40px;">
+    <div class="hero-bg"><img src="images/project3.png" alt="Background"></div>
+    <div class="container">
+      <div data-aos style="display:inline-flex;align-items:center;gap:8px;padding:8px 20px;background:var(--bg-glass);border:1px solid var(--border);border-radius:var(--radius-pill);font-size:13px;color:var(--text-dim);margin-bottom:28px;">
+        <span style="width:8px;height:8px;background:#22c55e;border-radius:50%;display:inline-block;animation:pulse 2s ease-in-out infinite;"></span>
+        Available for New Projects
+      </div>
+      <h1 class="section-title" data-aos data-delay="100">
+        I Build <span class="gradient-text">Premium</span><br>Websites That Convert
+      </h1>
+      <p class="section-desc" data-aos data-delay="200" style="font-size:19px;">
+        Professional website developer specializing in stunning,<br>high-performance digital experiences that grow your business.
+      </p>
+      <div data-aos data-delay="300" style="margin-top:36px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="portfolio.html" class="btn btn-primary"><span>View My Work</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="pricing.html" class="btn btn-outline"><span>See Pricing</span></a>
+        <a href="contact.html" class="btn btn-ghost"><span>Contact Me</span></a>
+      </div>
+      <!-- Typing text -->
+      <div data-aos data-delay="400" style="margin-top:40px;font-family:var(--font-display);font-size:clamp(18px,3vw,28px);color:var(--text-muted);">
+        I create <span class="typing-text gradient-text" data-words='["E-commerce Websites","Landing Pages","SaaS Platforms","Web Applications","Portfolio Sites","Business Websites"]' style="font-weight:700;"></span><span style="animation:pulse 1s step-end infinite;color:var(--accent);">|</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section" style="padding:60px 0 80px;">
+    <div class="container">
+      <div class="stats-row" data-aos>
+        <div class="stat-item"><span class="stat-num"><span data-count="150">0</span><span class="stat-plus">+</span></span><span class="stat-label">Projects Done</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num"><span data-count="80">0</span><span class="stat-plus">+</span></span><span class="stat-label">Happy Clients</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num"><span data-count="5">0</span><span class="stat-plus">+</span></span><span class="stat-label">Years Experience</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num"><span data-count="99">0</span><span class="stat-plus">%</span></span><span class="stat-label">Client Satisfaction</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee"><div class="marquee-inner">
+    <span class="marquee-item">WEB DESIGN <span class="dot"></span> WEB DEVELOPMENT <span class="dot"></span> E-COMMERCE <span class="dot"></span> SEO <span class="dot"></span> UI/UX <span class="dot"></span> BRANDING <span class="dot"></span> AI SOLUTIONS <span class="dot"></span> MOBILE APPS <span class="dot"></span></span>
+    <span class="marquee-item">WEB DESIGN <span class="dot"></span> WEB DEVELOPMENT <span class="dot"></span> E-COMMERCE <span class="dot"></span> SEO <span class="dot"></span> UI/UX <span class="dot"></span> BRANDING <span class="dot"></span> AI SOLUTIONS <span class="dot"></span> MOBILE APPS <span class="dot"></span></span>
+  </div></div>
+
+  <!-- INSTAGRAM BANNER -->
+  <section class="section" style="padding:60px 0;">
+    <div class="container" data-aos>
+      <a href="https://instagram.com/happy__raj__001" target="_blank" class="instagram-banner" id="instagram-banner">
+        <div class="ig-content">
+          <div class="ig-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="#fff" stroke="none"/></svg>
+          </div>
+          <div class="ig-text">
+            <h3>Follow Me on Instagram</h3>
+            <p>@happy__raj__001 — Behind the scenes, tips, and daily coding life ✨</p>
+          </div>
+        </div>
+        <span class="ig-follow-btn">Follow Now →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- TRUSTED BY -->
+  <section class="trusted-section">
+    <div class="container">
+      <p style="text-align:center;font-size:12px;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:3px;margin-bottom:32px;">Trusted by Leading Brands</p>
+      <div class="trusted-logos">
+        <div class="logo-item">TechNova</div>
+        <div class="logo-item">LuxeStore</div>
+        <div class="logo-item">CloudSync</div>
+        <div class="logo-item">StyleHub</div>
+        <div class="logo-item">StartupX</div>
+        <div class="logo-item">DigiFlow</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES OVERVIEW -->
+  <section class="section" id="services-overview">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">What I Do</span>
+        <h2 class="section-title">Services That <span class="gradient-text">Deliver Results</span></h2>
+        <p class="section-desc">From concept to launch, I handle everything your business needs online.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px;">
+        <div class="card-3d" data-aos>
+          <div style="width:52px;height:52px;border-radius:12px;background:rgba(124,92,255,.1);display:flex;align-items:center;justify-content:center;margin-bottom:20px;color:var(--accent);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3 style="font-family:var(--font-display);font-size:20px;font-weight:600;margin-bottom:10px;">Website Development</h3>
+          <p style="color:var(--text-dim);font-size:14px;line-height:1.7;">Custom-built, high-performance websites that look stunning on every device.</p>
+        </div>
+        <div class="card-3d" data-aos data-delay="100">
+          <div style="width:52px;height:52px;border-radius:12px;background:rgba(0,212,255,.1);display:flex;align-items:center;justify-content:center;margin-bottom:20px;color:var(--accent2);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 style="font-family:var(--font-display);font-size:20px;font-weight:600;margin-bottom:10px;">UI/UX Design</h3>
+          <p style="color:var(--text-dim);font-size:14px;line-height:1.7;">Beautiful, intuitive interfaces designed for maximum user engagement.</p>
+        </div>
+        <div class="card-3d" data-aos data-delay="200">
+          <div style="width:52px;height:52px;border-radius:12px;background:rgba(255,92,170,.1);display:flex;align-items:center;justify-content:center;margin-bottom:20px;color:var(--accent3);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          </div>
+          <h3 style="font-family:var(--font-display);font-size:20px;font-weight:600;margin-bottom:10px;">E-Commerce</h3>
+          <p style="color:var(--text-dim);font-size:14px;line-height:1.7;">Fully-featured online stores with secure payments and smooth checkout.</p>
+        </div>
+        <div class="card-3d" data-aos data-delay="300">
+          <div style="width:52px;height:52px;border-radius:12px;background:rgba(34,197,94,.1);display:flex;align-items:center;justify-content:center;margin-bottom:20px;color:#22c55e;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </div>
+          <h3 style="font-family:var(--font-display);font-size:20px;font-weight:600;margin-bottom:10px;">AI Integration</h3>
+          <p style="color:var(--text-dim);font-size:14px;line-height:1.7;">Smart chatbots, AI tools and automation to supercharge your business.</p>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:48px;" data-aos>
+        <a href="services.html" class="btn btn-outline">All Services →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO PREVIEW -->
+  <section class="section" id="work-preview">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Recent <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;">
+        <div class="work-card" data-aos>
+          <div class="work-thumb"><img src="images/project1.png" alt="LuxeStore" style="width:100%;height:100%;object-fit:cover;"><div class="work-overlay"><span>View Project</span></div></div>
+          <div class="work-body"><span class="work-tag">E-Commerce</span><h3>LuxeStore — Online Fashion</h3><p>Premium fashion e-commerce with 200% conversion increase.</p></div>
+        </div>
+        <div class="work-card" data-aos data-delay="100">
+          <div class="work-thumb"><img src="images/project2.png" alt="CloudSync" style="width:100%;height:100%;object-fit:cover;"><div class="work-overlay"><span>View Project</span></div></div>
+          <div class="work-body"><span class="work-tag">SaaS</span><h3>CloudSync — Dashboard App</h3><p>Enterprise SaaS dashboard with real-time analytics.</p></div>
+        </div>
+        <div class="work-card" data-aos data-delay="200">
+          <div class="work-thumb"><img src="images/project3.png" alt="TechNova" style="width:100%;height:100%;object-fit:cover;"><div class="work-overlay"><span>View Project</span></div></div>
+          <div class="work-body"><span class="work-tag">Business</span><h3>TechNova — Agency Site</h3><p>Modern agency website with 3D animations and effects.</p></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:48px;" data-aos>
+        <a href="portfolio.html" class="btn btn-primary">View All Projects →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS PREVIEW -->
+  <section class="section" style="background:var(--bg-card);">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Clients <span class="gradient-text">Say</span></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;">
+        <div class="testimonial-card" data-aos>
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Happy Raj delivered an incredible website that exceeded all our expectations. Our conversions went up 300%!"</p>
+          <div class="testimonial-author"><div class="testimonial-avatar">A</div><div><div class="testimonial-name">Alex Johnson</div><div class="testimonial-role">CEO, TechStart Inc.</div></div></div>
+        </div>
+        <div class="testimonial-card" data-aos data-delay="100">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The most professional developer I've ever worked with. Fast delivery, stunning design, and amazing support."</p>
+          <div class="testimonial-author"><div class="testimonial-avatar">S</div><div><div class="testimonial-name">Sarah Williams</div><div class="testimonial-role">Founder, Luxe Brand</div></div></div>
+        </div>
+        <div class="testimonial-card" data-aos data-delay="200">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Our e-commerce sales doubled within the first month of the new website. Absolutely worth every penny!"</p>
+          <div class="testimonial-author"><div class="testimonial-avatar">M</div><div><div class="testimonial-name">Michael Chen</div><div class="testimonial-role">Owner, StyleHub</div></div></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:48px;" data-aos>
+        <a href="testimonials.html" class="btn btn-outline">All Reviews →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="text-align:center;">
+    <div class="container" data-aos>
+      <h2 style="font-family:var(--font-display);font-size:clamp(32px,5vw,54px);font-weight:800;margin-bottom:18px;letter-spacing:-1px;">
+        Ready to Build Your <span class="gradient-text">Dream Website</span>?
+      </h2>
+      <p style="color:var(--text-dim);font-size:18px;max-width:550px;margin:0 auto 36px;">
+        Let's create something amazing together. Get a free consultation today.
+      </p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="contact.html" class="btn btn-primary" style="font-size:17px;padding:18px 40px;">
+          Start Your Project <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="pricing.html" class="btn btn-outline" style="font-size:17px;padding:18px 40px;">View Pricing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOATING INSTAGRAM BADGE -->
+  <a href="https://instagram.com/happy__raj__001" target="_blank" class="floating-badge" id="floating-ig-badge">
+    <span class="badge-dot"></span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg>
+    @happy__raj__001
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="font-size:22px;">Happy<span style="color:var(--accent)">.</span>Dev</div>
+          <p>Professional website developer creating premium digital experiences that grow businesses.</p>
+        </div>
+        <div><div class="footer-title">Pages</div><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="pricing.html">Pricing</a></li></ul></div>
+        <div><div class="footer-title">More</div><ul class="footer-links"><li><a href="blog.html">Blog</a></li><li><a href="testimonials.html">Reviews</a></li><li><a href="process.html">Process</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><div class="footer-title">Contact</div><ul class="footer-links"><li><a href="mailto:hello@happyraj.dev">hello@happyraj.dev</a></li><li><a href="tel:+917348515239">+91 73485 15239</a></li><li><a href="#">India 🇮🇳</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Happy Raj. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="#" aria-label="Twitter/X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://instagram.com/happy__raj__001" target="_blank" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
